@@ -18,6 +18,28 @@ header{
     align-items: center;
 }
 .logo{
-    font-size: 24px;
+    font-size: 22px;
     font-weight: bold;
+    color: #2e4a2e;
 }
+.logo span{
+    font-weight: normal;
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+nav a{
+    color: #333;
+    text-decoration: none;
+    margin: 0 12px;
+}
+nav a.active{
+    border-bottom: 2px solid #7a9e7e;
+}
+.btn-verde{
+    background: #5a7d5a; color: #fff; border: none; padding: 12px 20px; border-radius: 30px; cursor: pointer;
+}
+ /*HOME*/
+ .hero{
+    display: flex;
+    justify-content: center;
+ }
