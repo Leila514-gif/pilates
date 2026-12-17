@@ -41,5 +41,112 @@ nav a.active{
  /*HOME*/
  .hero{
     display: flex;
-    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    align-items: center;
  }
+ .hero-text{
+    flex: 1;
+ }
+ .hero-text h1{
+    font-size: 70px;
+    margin: 10px;
+    color: #2e4a2e;
+    line-height: 0.9;
+ }
+ .hero-text h1 span{
+    font-size: 70px;
+    color: #2e4a2e;
+    letter-spacing: 8px;
+ }
+ .subtitle{
+    font-size: 13px;
+    color: #7a9e7e;
+  letter-spacing: 3px;
+    margin: 10px;
+ }
+ .descripcion{
+    color: #666;
+    line-height: 1.5;
+ }
+ .botones{
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+ }
+ .btn-blanco{
+    background: #fff; color: #5a7d5a; border: 1px solid #5a7d5a; padding: 12px 20px; border-radius: 30px; cursor: pointer;
+ }
+ .numeros{
+    display: flex;
+    gap: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+ }
+ .numeros b{
+    font-size: 24px;
+    color: #2e4a2e;
+ }
+
+ /*FOTO FORMA ARCO*/
+ .hero-img{
+    flex: 1;
+    position: relative;
+ }
+ .hero-img img{
+    width: 100%;
+    object-fit: cover;
+    height: 550px;
+    
+ /*LO QUE LE PONE EL ARCO A LA IMAGEN*/
+ bORDER-RADIUS: 250px 250px 20px 20px;
+ }
+ /*TARJETAS SOBRE LA FOTO*/
+ .tarjeta{
+    position: absolute;
+    background: #fff;
+    padding: 12px 18px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+   
+ }
+ .tarjeta-arriba{
+    top: 30px;
+    right: 10px;
+ }
+ .tarjeta-abajo{
+    bottom: 30px;
+    left: 10px;
+ }
+ /*PERFILES*/
+    .perfiles{
+        text-align: center;
+        padding: 40px;
+      
+    }
+.perfiles h2{
+    font-size: 45px;
+    color: #2e4a2e;
+    margin: 5px;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+.card{
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    width: 250px;
+    justify-content: center;
+}
+.card button{
+    background: none; 
+    border: none;
+    color: #5a7d5a;
+    cursor: pointer;
+    font-weight: bold;
+}
