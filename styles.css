@@ -1,4 +1,19 @@
-.img {
+.hero{
+    position: relative;
+}
+.hero img{
     width: 100%;
-    height: auto;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    color: white;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 20px;
+    border-radius: 15px;
 }
